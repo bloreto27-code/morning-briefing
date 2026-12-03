@@ -1,66 +1,66 @@
 {
   "date": "2026-12-03",
-  "timestamp": "2026-12-03T17:57:35.304700",
-  "fx_rate": 1.4264,
-  "total_portfolio_cad": 1160.0,
-  "total_gain_cad": -72.09,
-  "total_gain_pct": -5.86,
+  "timestamp": "2026-12-03T20:23:20.081922",
+  "fx_rate": 1.4269,
+  "total_portfolio_cad": 1151.08,
+  "total_gain_cad": -81.33,
+  "total_gain_pct": -6.61,
   "cash_cad": 1.3,
   "positions": {
     "CEG": {
-      "price": 267.15,
-      "value_cad": 514.09,
-      "weight_pct": 44.32,
-      "gain_pct": 7.6,
+      "price": 264.58,
+      "value_cad": 509.32,
+      "weight_pct": 44.25,
+      "gain_pct": 6.57,
       "currency": "USD"
     },
     "ETN": {
-      "price": 361.52,
-      "value_cad": 88.38,
-      "weight_pct": 7.62,
-      "gain_pct": -4.63,
+      "price": 357.71,
+      "value_cad": 87.48,
+      "weight_pct": 7.6,
+      "gain_pct": -5.63,
       "currency": "USD"
     },
     "GEV": {
-      "price": 863.49,
-      "value_cad": 7.02,
-      "weight_pct": 0.61,
-      "gain_pct": -0.4,
+      "price": 847.18,
+      "value_cad": 6.89,
+      "weight_pct": 0.6,
+      "gain_pct": -2.23,
       "currency": "USD"
     },
     "OSS": {
-      "price": 5.64,
-      "value_cad": 48.27,
-      "weight_pct": 4.16,
-      "gain_pct": -64.26,
+      "price": 5.5,
+      "value_cad": 47.09,
+      "weight_pct": 4.09,
+      "gain_pct": -65.15,
       "currency": "USD"
     },
     "PWR": {
-      "price": 699.14,
-      "value_cad": 76.98,
-      "weight_pct": 6.64,
-      "gain_pct": 8.05,
+      "price": 689.22,
+      "value_cad": 75.93,
+      "weight_pct": 6.6,
+      "gain_pct": 6.53,
       "currency": "USD"
     },
     "SOFI": {
-      "price": 13.57,
-      "value_cad": 93.67,
-      "weight_pct": 8.08,
-      "gain_pct": -21.19,
+      "price": 13.48,
+      "value_cad": 93.08,
+      "weight_pct": 8.09,
+      "gain_pct": -21.72,
       "currency": "USD"
     },
     "VFV.TO": {
-      "price": 187.77,
-      "value_cad": 202.81,
-      "weight_pct": 17.48,
-      "gain_pct": 2.06,
+      "price": 187.54,
+      "value_cad": 202.56,
+      "weight_pct": 17.6,
+      "gain_pct": 1.93,
       "currency": "CAD"
     },
     "XEQT.TO": {
-      "price": 44.74,
-      "value_cad": 127.48,
-      "weight_pct": 10.99,
-      "gain_pct": -1.5,
+      "price": 44.72,
+      "value_cad": 127.43,
+      "weight_pct": 11.07,
+      "gain_pct": -1.54,
       "currency": "CAD"
     }
   },
@@ -84,6 +84,6 @@
   "breaches": [
     "CEG"
   ],
-  "theme_exposure_pct": 88.9,
-  "core_pct": 11.0
+  "theme_exposure_pct": 88.8,
+  "core_pct": 11.1
 }
