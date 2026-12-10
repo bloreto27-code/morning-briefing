@@ -1,65 +1,65 @@
 {
   "date": "2026-12-10",
-  "timestamp": "2026-12-10T06:09:22.142594",
-  "fx_rate": 1.4295,
-  "total_portfolio_cad": 1088.88,
-  "total_gain_cad": -145.17,
-  "total_gain_pct": -11.78,
+  "timestamp": "2026-12-10T08:41:27.140721",
+  "fx_rate": 1.4331,
+  "total_portfolio_cad": 1090.79,
+  "total_gain_cad": -145.55,
+  "total_gain_pct": -11.79,
   "cash_cad": 1.3,
   "positions": {
     "CEG": {
       "price": 242.32,
-      "value_cad": 467.32,
-      "weight_pct": 42.92,
+      "value_cad": 468.49,
+      "weight_pct": 42.95,
       "gain_pct": -2.4,
       "currency": "USD"
     },
     "ETN": {
       "price": 336.56,
-      "value_cad": 82.47,
-      "weight_pct": 7.57,
+      "value_cad": 82.68,
+      "weight_pct": 7.58,
       "gain_pct": -11.21,
       "currency": "USD"
     },
     "GEV": {
       "price": 741.49,
-      "value_cad": 6.05,
+      "value_cad": 6.06,
       "weight_pct": 0.56,
       "gain_pct": -14.37,
       "currency": "USD"
     },
     "OSS": {
       "price": 5.04,
-      "value_cad": 43.23,
+      "value_cad": 43.34,
       "weight_pct": 3.97,
       "gain_pct": -68.06,
       "currency": "USD"
     },
     "PWR": {
       "price": 640.31,
-      "value_cad": 70.66,
+      "value_cad": 70.84,
       "weight_pct": 6.49,
       "gain_pct": -1.04,
       "currency": "USD"
     },
     "SOFI": {
       "price": 13.33,
-      "value_cad": 92.22,
-      "weight_pct": 8.47,
+      "value_cad": 92.45,
+      "weight_pct": 8.48,
       "gain_pct": -22.58,
       "currency": "USD"
     },
     "VFV.TO": {
       "price": 184.3,
       "value_cad": 199.06,
-      "weight_pct": 18.28,
+      "weight_pct": 18.25,
       "gain_pct": 0.17,
       "currency": "CAD"
     },
     "XEQT.TO": {
       "price": 44.42,
       "value_cad": 126.57,
-      "weight_pct": 11.62,
+      "weight_pct": 11.6,
       "gain_pct": -2.2,
       "currency": "CAD"
     }
