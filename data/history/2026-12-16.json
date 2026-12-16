@@ -1,22 +1,22 @@
 {
   "date": "2026-12-16",
-  "timestamp": "2026-12-16T05:09:03.484460",
-  "fx_rate": 1.4445,
-  "total_portfolio_cad": 1068.07,
-  "total_gain_cad": -175.49,
+  "timestamp": "2026-12-16T07:39:02.010534",
+  "fx_rate": 1.4446,
+  "total_portfolio_cad": 1068.11,
+  "total_gain_cad": -175.51,
   "total_gain_pct": -14.13,
   "cash_cad": 1.3,
   "positions": {
     "CEG": {
       "price": 242.28,
-      "value_cad": 472.15,
+      "value_cad": 472.18,
       "weight_pct": 44.21,
       "gain_pct": -2.42,
       "currency": "USD"
     },
     "ETN": {
       "price": 306.34,
-      "value_cad": 75.85,
+      "value_cad": 75.86,
       "weight_pct": 7.1,
       "gain_pct": -19.18,
       "currency": "USD"
